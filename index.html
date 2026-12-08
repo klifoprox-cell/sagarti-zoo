@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Зоопарк — SAGARTI LAB</title>
+  <meta name="description" content="Шесть керамических персонажей коллекции «Зоопарк» SAGARTI LAB.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="page.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#top" aria-label="SAGARTI, в начало"><img class="brand-mark" src="assets/brand/mark.png" alt="" width="23" height="32"><img class="brand-wordmark" src="assets/brand/wordmark.svg" alt="SAGARTI" width="128" height="24"></a></header>
+  <main id="top">
+    <section class="collection-intro" aria-labelledby="page-title">
+      <p class="collection-eyebrow">Керамический декор</p>
+      <h1 id="page-title">Зоопарк</h1>
+      <p class="collection-tagline">У каждого свой характер.</p>
+    </section>
+    <div class="hero color-reveal" id="collection-drawing" tabindex="0" aria-label="Рисунок коллекции «Зоопарк»: наведите курсор, чтобы проявить цвет">
+      <img class="hero-drawing" src="assets/hero/zveri-drawing-4k-v1.png" alt="Шесть звериных сосудов коллекции «Зоопарк» — карандашный рисунок на бумаге" fetchpriority="high">
+      <img class="hero-color" src="assets/hero/zveri-vessels-paper-v1.png" alt="" aria-hidden="true" fetchpriority="high">
+    </div>
+    <div class="content">
+      <section class="products-section" aria-label="Персонажи коллекции «Зоопарк»">
+        <div class="cards" id="cards"></div>
+      </section>
+      <section class="gallery-section" aria-labelledby="gallery-title">
+        <div class="section-heading"><div><p class="eyebrow">Истории и характеры</p><h2 id="gallery-title">Помощники на каждый день</h2></div><p class="intro">Фотографии, авторские эскизы<br>и маленькие истории в движении.</p></div>
+        <div id="galleries"></div>
+      </section>
+      <section class="packaging" id="packaging" aria-labelledby="packaging-title">
+        <div class="section-heading"><div><p class="eyebrow">История одной посылки</p><h2 id="packaging-title">От рисунка — к вам</h2></div><div class="copy"><p>Сначала я рисую характер — взгляд, улыбку, маленькие привычки. Потом в мастерской рисунок обретает форму и становится керамическим персонажем.</p><p>И однажды он отправляется к вам — в жёлтом ящике, с любовью. Осталось открыть застёжку и познакомиться.</p></div></div>
+        <div class="journey">
+          <figure><button class="photo process-photo" data-image="assets/process/olga-drawing-source.png" data-region="47 105 518 647.5" data-monochrome="true" data-alt="Ольга рисует мордашку персонажа на планшете"><svg viewBox="47 105 518 647.5" role="img" aria-label="Ольга рисует персонажа"><image href="assets/process/olga-drawing-source.png" width="2305" height="1421"/></svg></button><figcaption>Сначала — рисунок</figcaption></figure>
+          <figure><button class="photo process-photo" data-image="assets/process/vakhid-giraffe-original.jpg" data-monochrome="true" data-alt="Вахид работает над формой жирафа Ладоши"><img src="assets/process/vakhid-giraffe-original.jpg" alt="Ладоша в мастерской" loading="lazy"></button><figcaption>Потом — форма</figcaption></figure>
+          <figure><button class="photo" data-image="assets/packaging/zoo-yellow-box-stamps-v1.png" data-alt="Жёлтый ящик коллекции «Зоопарк»"><img src="assets/packaging/zoo-yellow-box-stamps-v1.png" alt="Упаковка коллекции" loading="lazy"></button><figcaption>С любовью — к вам</figcaption></figure>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer" id="footer" aria-label="SAGARTI">
+    <div class="site-footer-inner">
+      <div class="site-footer-signature">
+      <a class="site-footer-logo" href="https://sagarti.com/" aria-label="SAGARTI — главная страница">
+        <img src="assets/brand/wordmark.svg" alt="SAGARTI" width="180" height="34">
+      </a>
+      <div class="site-footer-bottom">
+        <span class="site-footer-tagline">LIGHT HARMONY MASTERS</span>
+        <span class="site-footer-copyright">© Sagarti 2026. All rights reserved.</span>
+      </div>
+      </div>
+    </div>
+  </footer>
+  <dialog id="lightbox" aria-label="Просмотр фотографии"><div class="lightbox-bar"><span id="lightbox-counter"></span><button id="lightbox-close" type="button">Закрыть ×</button></div><img id="lightbox-image" alt=""><div class="lightbox-bar"><button id="lightbox-prev" type="button">← Назад</button><span id="lightbox-caption"></span><button id="lightbox-next" type="button">Далее →</button></div></dialog>
+</body>
+</html>
